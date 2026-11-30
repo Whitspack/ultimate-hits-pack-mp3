@@ -46,15 +46,22 @@
   <!-- End Meta Pixel Code -->
 
   <style>
-    /* Customização leve para players de áudio em tema escuro */
+    /* Player de áudio em alto contraste com destaque amarelo dourado */
     audio {
-      height: 38px;
-      border-radius: 8px;
+      height: 40px;
+      border-radius: 10px;
       width: 100%;
+      color-scheme: light;
     }
     audio::-webkit-media-controls-panel {
-      background-color: #27272a;
-      color: #ffffff;
+      background: linear-gradient(90deg, #fbbf24 0%, #f59e0b 100%);
+      color: #09090b;
+    }
+    audio::-webkit-media-controls-play-button,
+    audio::-webkit-media-controls-current-time-display,
+    audio::-webkit-media-controls-time-remaining-display,
+    audio::-webkit-media-controls-mute-button {
+      color: #09090b;
     }
   </style>
 </head>
@@ -111,10 +118,10 @@
 
       <div class="space-y-4">
         <!-- Prévia 1 -->
-        <div class="bg-zinc-900 border border-zinc-800 hover:border-amber-400/40 transition p-4 rounded-xl">
-          <div class="flex justify-between items-center mb-2">
-            <span class="font-bold text-sm text-amber-400">01. Prévia 1 · Modão Raiz</span>
-            <span class="text-xs text-zinc-400 font-medium">MP3 Alta Qualidade</span>
+        <div class="bg-zinc-800/95 border border-amber-400/45 hover:border-amber-400 transition p-4 rounded-xl shadow-md shadow-black/30">
+          <div class="flex justify-between items-center gap-2 mb-2">
+            <span class="font-extrabold text-sm text-amber-300">01. Prévia 1 · Modão Raiz</span>
+            <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2.5 py-0.5 rounded-md">MP3 Alta Qualidade</span>
           </div>
           <audio controls preload="none" onplay="pausarOutros(this)">
             <source src="midia/previa1.mp3" type="audio/mpeg">
@@ -123,10 +130,10 @@
         </div>
 
         <!-- Prévia 2 -->
-        <div class="bg-zinc-900 border border-zinc-800 hover:border-amber-400/40 transition p-4 rounded-xl">
-          <div class="flex justify-between items-center mb-2">
-            <span class="font-bold text-sm text-amber-400">02. Prévia 2 · Modão Raiz</span>
-            <span class="text-xs text-zinc-400 font-medium">MP3 Alta Qualidade</span>
+        <div class="bg-zinc-800/95 border border-amber-400/45 hover:border-amber-400 transition p-4 rounded-xl shadow-md shadow-black/30">
+          <div class="flex justify-between items-center gap-2 mb-2">
+            <span class="font-extrabold text-sm text-amber-300">02. Prévia 2 · Modão Raiz</span>
+            <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2.5 py-0.5 rounded-md">MP3 Alta Qualidade</span>
           </div>
           <audio controls preload="none" onplay="pausarOutros(this)">
             <source src="midia/previa2.mp3" type="audio/mpeg">
@@ -135,10 +142,10 @@
         </div>
 
         <!-- Prévia 3 -->
-        <div class="bg-zinc-900 border border-zinc-800 hover:border-amber-400/40 transition p-4 rounded-xl">
-          <div class="flex justify-between items-center mb-2">
-            <span class="font-bold text-sm text-amber-400">03. Prévia 3 · Modão Raiz</span>
-            <span class="text-xs text-zinc-400 font-medium">MP3 Alta Qualidade</span>
+        <div class="bg-zinc-800/95 border border-amber-400/45 hover:border-amber-400 transition p-4 rounded-xl shadow-md shadow-black/30">
+          <div class="flex justify-between items-center gap-2 mb-2">
+            <span class="font-extrabold text-sm text-amber-300">03. Prévia 3 · Modão Raiz</span>
+            <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2.5 py-0.5 rounded-md">MP3 Alta Qualidade</span>
           </div>
           <audio controls preload="none" onplay="pausarOutros(this)">
             <source src="midia/previa3.mp3" type="audio/mpeg">
@@ -252,30 +259,30 @@
 
         <!-- 3 Prévias do Estilo Reggae -->
         <div class="previas-lista hidden mt-4 pt-4 border-t border-zinc-800 space-y-2.5">
-          <div class="bg-zinc-950/90 border border-zinc-800 p-3 rounded-xl">
-            <div class="flex justify-between items-center mb-1.5">
-              <span class="text-xs font-bold text-amber-400">🎵 Faixa 01 • Pedra Clássica Roots</span>
-              <span class="text-[11px] text-zinc-400">320kbps</span>
+          <div class="bg-zinc-800/95 border border-amber-400/45 p-3.5 rounded-xl shadow-md shadow-black/30">
+            <div class="flex justify-between items-center gap-2 mb-2">
+              <span class="text-xs sm:text-sm font-extrabold text-amber-300">🎵 Faixa 01 • Pedra Clássica Roots</span>
+              <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2 py-0.5 rounded-md">320kbps</span>
             </div>
             <audio controls preload="none" onplay="pausarOutros(this)">
               <source src="midia/reggae-previa1.mp3" type="audio/mpeg">
             </audio>
           </div>
 
-          <div class="bg-zinc-950/90 border border-zinc-800 p-3 rounded-xl">
-            <div class="flex justify-between items-center mb-1.5">
-              <span class="text-xs font-bold text-amber-400">🎵 Faixa 02 • Versão Radiola Grave</span>
-              <span class="text-[11px] text-zinc-400">320kbps</span>
+          <div class="bg-zinc-800/95 border border-amber-400/45 p-3.5 rounded-xl shadow-md shadow-black/30">
+            <div class="flex justify-between items-center gap-2 mb-2">
+              <span class="text-xs sm:text-sm font-extrabold text-amber-300">🎵 Faixa 02 • Versão Radiola Grave</span>
+              <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2 py-0.5 rounded-md">320kbps</span>
             </div>
             <audio controls preload="none" onplay="pausarOutros(this)">
               <source src="midia/reggae-previa2.mp3" type="audio/mpeg">
             </audio>
           </div>
 
-          <div class="bg-zinc-950/90 border border-zinc-800 p-3 rounded-xl">
-            <div class="flex justify-between items-center mb-1.5">
-              <span class="text-xs font-bold text-amber-400">🎵 Faixa 03 • Dub & Melodia Marcante</span>
-              <span class="text-[11px] text-zinc-400">320kbps</span>
+          <div class="bg-zinc-800/95 border border-amber-400/45 p-3.5 rounded-xl shadow-md shadow-black/30">
+            <div class="flex justify-between items-center gap-2 mb-2">
+              <span class="text-xs sm:text-sm font-extrabold text-amber-300">🎵 Faixa 03 • Dub & Melodia Marcante</span>
+              <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2 py-0.5 rounded-md">320kbps</span>
             </div>
             <audio controls preload="none" onplay="pausarOutros(this)">
               <source src="midia/reggae-previa3.mp3" type="audio/mpeg">
@@ -366,30 +373,30 @@
 
         <!-- 3 Prévias do Estilo Forró -->
         <div class="previas-lista hidden mt-4 pt-4 border-t border-zinc-800 space-y-2.5">
-          <div class="bg-zinc-950/90 border border-zinc-800 p-3 rounded-xl">
-            <div class="flex justify-between items-center mb-1.5">
-              <span class="text-xs font-bold text-amber-400">🎵 Faixa 01 • Forró das Antigas Inesquecível</span>
-              <span class="text-[11px] text-zinc-400">320kbps</span>
+          <div class="bg-zinc-800/95 border border-amber-400/45 p-3.5 rounded-xl shadow-md shadow-black/30">
+            <div class="flex justify-between items-center gap-2 mb-2">
+              <span class="text-xs sm:text-sm font-extrabold text-amber-300">🎵 Faixa 01 • Forró das Antigas Inesquecível</span>
+              <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2 py-0.5 rounded-md">320kbps</span>
             </div>
             <audio controls preload="none" onplay="pausarOutros(this)">
               <source src="midia/forro-previa1.mp3" type="audio/mpeg">
             </audio>
           </div>
 
-          <div class="bg-zinc-950/90 border border-zinc-800 p-3 rounded-xl">
-            <div class="flex justify-between items-center mb-1.5">
-              <span class="text-xs font-bold text-amber-400">🎵 Faixa 02 • Vaquejada & Paredão</span>
-              <span class="text-[11px] text-zinc-400">320kbps</span>
+          <div class="bg-zinc-800/95 border border-amber-400/45 p-3.5 rounded-xl shadow-md shadow-black/30">
+            <div class="flex justify-between items-center gap-2 mb-2">
+              <span class="text-xs sm:text-sm font-extrabold text-amber-300">🎵 Faixa 02 • Vaquejada & Paredão</span>
+              <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2 py-0.5 rounded-md">320kbps</span>
             </div>
             <audio controls preload="none" onplay="pausarOutros(this)">
               <source src="midia/forro-previa2.mp3" type="audio/mpeg">
             </audio>
           </div>
 
-          <div class="bg-zinc-950/90 border border-zinc-800 p-3 rounded-xl">
-            <div class="flex justify-between items-center mb-1.5">
-              <span class="text-xs font-bold text-amber-400">🎵 Faixa 03 • Sucesso Atualizado</span>
-              <span class="text-[11px] text-zinc-400">320kbps</span>
+          <div class="bg-zinc-800/95 border border-amber-400/45 p-3.5 rounded-xl shadow-md shadow-black/30">
+            <div class="flex justify-between items-center gap-2 mb-2">
+              <span class="text-xs sm:text-sm font-extrabold text-amber-300">🎵 Faixa 03 • Sucesso Atualizado</span>
+              <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2 py-0.5 rounded-md">320kbps</span>
             </div>
             <audio controls preload="none" onplay="pausarOutros(this)">
               <source src="midia/forro-previa3.mp3" type="audio/mpeg">
@@ -480,30 +487,30 @@
 
         <!-- 3 Prévias do Estilo Sertanejo -->
         <div class="previas-lista hidden mt-4 pt-4 border-t border-zinc-800 space-y-2.5">
-          <div class="bg-zinc-950/90 border border-zinc-800 p-3 rounded-xl">
-            <div class="flex justify-between items-center mb-1.5">
-              <span class="text-xs font-bold text-amber-400">🎵 Faixa 01 • Modão Raiz Apaixonado</span>
-              <span class="text-[11px] text-zinc-400">320kbps</span>
+          <div class="bg-zinc-800/95 border border-amber-400/45 p-3.5 rounded-xl shadow-md shadow-black/30">
+            <div class="flex justify-between items-center gap-2 mb-2">
+              <span class="text-xs sm:text-sm font-extrabold text-amber-300">🎵 Faixa 01 • Modão Raiz Apaixonado</span>
+              <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2 py-0.5 rounded-md">320kbps</span>
             </div>
             <audio controls preload="none" onplay="pausarOutros(this)">
               <source src="midia/sertanejo-previa1.mp3" type="audio/mpeg">
             </audio>
           </div>
 
-          <div class="bg-zinc-950/90 border border-zinc-800 p-3 rounded-xl">
-            <div class="flex justify-between items-center mb-1.5">
-              <span class="text-xs font-bold text-amber-400">🎵 Faixa 02 • Sertanejo Universitário Top</span>
-              <span class="text-[11px] text-zinc-400">320kbps</span>
+          <div class="bg-zinc-800/95 border border-amber-400/45 p-3.5 rounded-xl shadow-md shadow-black/30">
+            <div class="flex justify-between items-center gap-2 mb-2">
+              <span class="text-xs sm:text-sm font-extrabold text-amber-300">🎵 Faixa 02 • Sertanejo Universitário Top</span>
+              <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2 py-0.5 rounded-md">320kbps</span>
             </div>
             <audio controls preload="none" onplay="pausarOutros(this)">
               <source src="midia/sertanejo-previa2.mp3" type="audio/mpeg">
             </audio>
           </div>
 
-          <div class="bg-zinc-950/90 border border-zinc-800 p-3 rounded-xl">
-            <div class="flex justify-between items-center mb-1.5">
-              <span class="text-xs font-bold text-amber-400">🎵 Faixa 03 • Seleção Churrasco & Estrada</span>
-              <span class="text-[11px] text-zinc-400">320kbps</span>
+          <div class="bg-zinc-800/95 border border-amber-400/45 p-3.5 rounded-xl shadow-md shadow-black/30">
+            <div class="flex justify-between items-center gap-2 mb-2">
+              <span class="text-xs sm:text-sm font-extrabold text-amber-300">🎵 Faixa 03 • Seleção Churrasco & Estrada</span>
+              <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2 py-0.5 rounded-md">320kbps</span>
             </div>
             <audio controls preload="none" onplay="pausarOutros(this)">
               <source src="midia/sertanejo-previa3.mp3" type="audio/mpeg">
@@ -594,30 +601,30 @@
 
         <!-- 3 Prévias do Estilo Flashback -->
         <div class="previas-lista hidden mt-4 pt-4 border-t border-zinc-800 space-y-2.5">
-          <div class="bg-zinc-950/90 border border-zinc-800 p-3 rounded-xl">
-            <div class="flex justify-between items-center mb-1.5">
-              <span class="text-xs font-bold text-amber-400">🎵 Faixa 01 • Clássico Anos 80/90</span>
-              <span class="text-[11px] text-zinc-400">320kbps</span>
+          <div class="bg-zinc-800/95 border border-amber-400/45 p-3.5 rounded-xl shadow-md shadow-black/30">
+            <div class="flex justify-between items-center gap-2 mb-2">
+              <span class="text-xs sm:text-sm font-extrabold text-amber-300">🎵 Faixa 01 • Clássico Anos 80/90</span>
+              <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2 py-0.5 rounded-md">320kbps</span>
             </div>
             <audio controls preload="none" onplay="pausarOutros(this)">
               <source src="midia/flashback-previa1.mp3" type="audio/mpeg">
             </audio>
           </div>
 
-          <div class="bg-zinc-950/90 border border-zinc-800 p-3 rounded-xl">
-            <div class="flex justify-between items-center mb-1.5">
-              <span class="text-xs font-bold text-amber-400">🎵 Faixa 02 • Eurodance & Pista 2000</span>
-              <span class="text-[11px] text-zinc-400">320kbps</span>
+          <div class="bg-zinc-800/95 border border-amber-400/45 p-3.5 rounded-xl shadow-md shadow-black/30">
+            <div class="flex justify-between items-center gap-2 mb-2">
+              <span class="text-xs sm:text-sm font-extrabold text-amber-300">🎵 Faixa 02 • Eurodance & Pista 2000</span>
+              <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2 py-0.5 rounded-md">320kbps</span>
             </div>
             <audio controls preload="none" onplay="pausarOutros(this)">
               <source src="midia/flashback-previa2.mp3" type="audio/mpeg">
             </audio>
           </div>
 
-          <div class="bg-zinc-950/90 border border-zinc-800 p-3 rounded-xl">
-            <div class="flex justify-between items-center mb-1.5">
-              <span class="text-xs font-bold text-amber-400">🎵 Faixa 03 • Remix Grave Automotivo</span>
-              <span class="text-[11px] text-zinc-400">320kbps</span>
+          <div class="bg-zinc-800/95 border border-amber-400/45 p-3.5 rounded-xl shadow-md shadow-black/30">
+            <div class="flex justify-between items-center gap-2 mb-2">
+              <span class="text-xs sm:text-sm font-extrabold text-amber-300">🎵 Faixa 03 • Remix Grave Automotivo</span>
+              <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2 py-0.5 rounded-md">320kbps</span>
             </div>
             <audio controls preload="none" onplay="pausarOutros(this)">
               <source src="midia/flashback-previa3.mp3" type="audio/mpeg">
@@ -921,10 +928,10 @@
       ].filter(f => f.nome || f.src);
 
       faixasContainer.innerHTML = faixas.map(faixa => `
-        <div class="bg-zinc-950/90 border border-zinc-800 p-3 rounded-xl">
-          <div class="flex justify-between items-center mb-1.5">
-            <span class="text-xs font-bold text-amber-400">🎵 ${faixa.nome}</span>
-            <span class="text-[11px] text-zinc-400">320kbps</span>
+        <div class="bg-zinc-800/95 border border-amber-400/45 p-3.5 rounded-xl shadow-md shadow-black/30">
+          <div class="flex justify-between items-center gap-2 mb-2">
+            <span class="text-xs sm:text-sm font-extrabold text-amber-300">🎵 ${faixa.nome}</span>
+            <span class="text-[11px] font-semibold bg-zinc-950/75 text-amber-200 border border-amber-400/25 px-2 py-0.5 rounded-md">320kbps</span>
           </div>
           <audio controls preload="metadata" onplay="pausarOutros(this)">
             <source src="${faixa.src}" type="audio/mpeg">
