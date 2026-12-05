@@ -174,7 +174,7 @@
         Escolha os Estilos do Seu Pacote
       </h2>
       <p class="text-zinc-400 text-sm sm:text-base max-w-2xl mx-auto">
-        Toque na <strong class="text-amber-400">capa ampliada de cada pack</strong> para ver os álbuns incluídos e ouvir prévias, ou marque a seleção para montar um pacote único.
+        Toque na <strong class="text-amber-400">capa ampliada de cada pack</strong> para ver os álbuns incluídos e ouvir prévias. Selecione um estilo para comprar avulso ou os quatro para adquirir o Combo Completo.
       </p>
     </div>
 
@@ -193,7 +193,7 @@
         data-preco-antigo="R$ 39,90"
         data-capa="estilo-reggae.jpg"
         data-fallback="https://placehold.co/800x600/18181b/fbbf24?text=PACK+REGGAE+ROOTS"
-        data-checkout="https://app.syncpayments.com.br//LINK-PACK-REGGAE"
+        data-checkout="https://link.syncpayments.com.br/WUJj1S"
         data-faixa1-nome="Faixa 01 • Pedra Clássica Marcante"
         data-faixa1-src="reggae-previa1.mp3"
         data-faixa2-nome="Faixa 02 • Pedra Clássica Marcante"
@@ -311,7 +311,7 @@
         data-preco-antigo="R$ 39,99"
         data-capa="estilo-forro.jpg"
         data-fallback="https://placehold.co/800x600/18181b/fbbf24?text=FORR%C3%93+PACK"
-        data-checkout="https://pay.cakto.com.br/LINK-PACK-FORRO"
+        data-checkout="https://link.syncpayments.com.br/RDml6V"
         data-faixa1-nome="Faixa 01 • Forró das Antigas Inesquecível"
         data-faixa1-src="forro-previa1.mp3"
         data-faixa2-nome="Faixa 02 • Vaquejada & Paredão"
@@ -425,7 +425,7 @@
         data-preco-antigo="R$ 39,99"
         data-capa="estilo-sertanejo.jpg"
         data-fallback="https://placehold.co/800x600/18181b/fbbf24?text=SERTANEJO+PACK"
-        data-checkout="https://pay.cakto.com.br/LINK-PACK-SERTANEJO"
+        data-checkout="https://link.syncpayments.com.br/BXk1KS"
         data-faixa1-nome="Faixa 01 • Modão Raiz Apaixonado"
         data-faixa1-src="sertanejo-previa1.mp3"
         data-faixa2-nome="Faixa 02 • Sertanejo Universitário Top"
@@ -539,7 +539,7 @@
         data-preco-antigo="R$ 39,99"
         data-capa="estilo-pagode.jpg"
         data-fallback="https://placehold.co/800x600/18181b/fbbf24?text=FLASHBACK+BASS"
-        data-checkout="https://pay.cakto.com.br/LINK-PACK-FLASHBACK"
+        data-checkout="https://link.syncpayments.com.br/zrTVrP"
         data-faixa1-nome="Faixa 01 • SAMBA & PAGODE ATUAIS E ANTIGAS"
         data-faixa1-src="flashback-previa1.mp3"
         data-faixa2-nome="Faixa 02 • SAMBA & PAGODE ATUAIS E ANTIGAS"
@@ -655,7 +655,7 @@
       </div>
 
       <p id="lista-estilos-escolhidos" class="text-sm text-zinc-300 mb-5">
-        Marque 2 ou mais estilos acima para montar um pacote único sem comprar separado.
+        Selecione um estilo para comprar individualmente ou marque os quatro estilos para adquirir o Combo Completo.
       </p>
 
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-zinc-800">
@@ -792,7 +792,7 @@
       <div class="mb-7">
         <p class="text-zinc-500 text-sm line-through">De R$ 79,96 por apenas</p>
         <div class="font-display text-4xl sm:text-6xl font-black text-amber-400 my-1">
-          R$ 49,90
+          R$ 39,99
         </div>
         <p class="text-xs text-zinc-400">Pagamento único via PIX ou Cartão</p>
       </div>
@@ -824,7 +824,7 @@
 
       <details class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 cursor-pointer shadow-sm">
         <summary class="font-bold text-amber-300">Posso escolher vários estilos em um único pacote?</summary>
-        <p class="text-zinc-300 mt-2 leading-relaxed">Sim! Basta marcar os estilos desejados no catálogo e clicar em "Levar Pacote Único" para avançar com a sua seleção reunida.</p>
+        <p class="text-zinc-300 mt-2 leading-relaxed">Você pode comprar cada estilo separadamente ou selecionar os quatro estilos para comprar o Combo Completo. Seleções de apenas dois ou três estilos não geram uma cobrança combinada.</p>
       </details>
 
       <details class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 cursor-pointer shadow-sm">
@@ -870,7 +870,7 @@
   <!-- SCRIPTS DE PERFORMANCE, MODAL INTERATIVO, PACOTE PERSONALIZADO E RASTREAMENTO -->
   <script>
     // Substitua pelo link do seu checkout de pacote personalizado / combo
-    const LINK_CHECKOUT_PACOTE_UNICO = 'https://link.syncpayments.com.br/zVu0E4';
+    const LINK_CHECKOUT_COMBO_COMPLETO = 'https://link.syncpayments.com.br/zVu0E4';
     let cardAtivoModal = null;
 
     // Garante que apenas um player toque por vez na página
@@ -1053,12 +1053,17 @@
       totalEl.textContent = formatarBRL(total);
 
       if (selecionados.length === 0) {
-        listaEl.textContent = 'Marque 2 ou mais estilos acima para montar um pacote único sem comprar separado.';
+        listaEl.textContent = 'Selecione um estilo para comprar individualmente ou marque os quatro estilos para adquirir o Combo Completo.';
         barraFixa.classList.add('hidden');
       } else {
-        listaEl.innerHTML = `<strong class="text-white">Estilos incluídos:</strong> ${selecionados.map(s => s.nome).join(' • ')}`;
+        const avisoSelecao = selecionados.length === 2 || selecionados.length === 3
+          ? ' — selecione os quatro estilos para liberar o Combo Completo.'
+          : selecionados.length === 4
+            ? ' — Combo Completo por R$ 39,99.'
+            : ' — compra individual.';
+        listaEl.innerHTML = `<strong class="text-white">Estilos incluídos:</strong> ${selecionados.map(s => s.nome).join(' • ')}<span class="text-amber-300">${avisoSelecao}</span>`;
         barraQtd.textContent = textoQtd;
-        barraTotal.textContent = formatarBRL(total);
+        barraTotal.textContent = formatarBRL(selecionados.length === 4 ? 39.99 : total);
         barraFixa.classList.remove('hidden');
       }
 
@@ -1075,35 +1080,43 @@
       atualizarPacote();
     }
 
-    // Finaliza a compra do pacote único montado
+    // Finaliza a compra sem permitir que uma seleção parcial seja cobrada como combo.
     function finalizarPacotePersonalizado() {
       const selecionados = obterEstilosSelecionados();
 
       if (selecionados.length === 0) {
-        alert('Marque pelo menos um estilo no catálogo para montar o seu pacote.');
+        alert('Selecione um estilo para comprar individualmente ou marque os quatro estilos para adquirir o Combo Completo.');
         document.getElementById('catalogo-estilos').scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
+
+      // Um único estilo usa seu próprio checkout individual.
+      // O Combo Completo só é liberado quando os quatro estilos estão selecionados.
+      if (selecionados.length === 2 || selecionados.length === 3) {
+        alert('O Combo Completo inclui os quatro estilos. Para não cobrar o valor do combo por uma seleção parcial, marque os quatro estilos ou desmarque até ficar apenas um estilo para compra avulsa.');
         return;
       }
 
       const urlBase = selecionados.length === 1
         ? selecionados[0].checkout
-        : LINK_CHECKOUT_PACOTE_UNICO;
-
-      const estilosParam = encodeURIComponent(selecionados.map(s => s.nome).join(', '));
-      const separadorBase = urlBase.includes('?') ? '&' : '?';
-      let urlFinal = `${urlBase}${separadorBase}estilos=${estilosParam}`;
+        : LINK_CHECKOUT_COMBO_COMPLETO;
 
       const paramsAtuais = new URLSearchParams(window.location.search);
+      const parametros = new URLSearchParams();
       paramsAtuais.forEach((valor, chave) => {
-        if (chave !== 'estilos') {
-          urlFinal += `&${encodeURIComponent(chave)}=${encodeURIComponent(valor)}`;
-        }
+        if (chave !== 'estilos') parametros.append(chave, valor);
       });
+      const query = parametros.toString();
+      const urlFinal = query ? `${urlBase}?${query}` : urlBase;
 
       if (typeof fbq === 'function') {
-        const valorTotal = selecionados.reduce((acc, item) => acc + item.preco, 0);
+        const valorTotal = selecionados.length === 4
+          ? 39.99
+          : selecionados.reduce((acc, item) => acc + item.preco, 0);
         fbq('track', 'InitiateCheckout', {
-          content_name: selecionados.map(s => s.nome).join(' + '),
+          content_name: selecionados.length === 4
+            ? 'Combo Completo - Todos os Estilos'
+            : selecionados[0].nome,
           num_items: selecionados.length,
           value: valorTotal,
           currency: 'BRL'
