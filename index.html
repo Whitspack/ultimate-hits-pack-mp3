@@ -1059,11 +1059,11 @@
         const avisoSelecao = selecionados.length === 2 || selecionados.length === 3
           ? ' — selecione os quatro estilos para liberar o Combo Completo.'
           : selecionados.length === 4
-            ? ' — Combo Completo por R$ 39,99.'
+            ? ' — Combo Completo por R$ 49,99.'
             : ' — compra individual.';
         listaEl.innerHTML = `<strong class="text-white">Estilos incluídos:</strong> ${selecionados.map(s => s.nome).join(' • ')}<span class="text-amber-300">${avisoSelecao}</span>`;
         barraQtd.textContent = textoQtd;
-        barraTotal.textContent = formatarBRL(selecionados.length === 4 ? 39.99 : total);
+        barraTotal.textContent = formatarBRL(selecionados.length === 4 ? 49.99 : total);
         barraFixa.classList.remove('hidden');
       }
 
@@ -1111,7 +1111,7 @@
 
       if (typeof fbq === 'function') {
         const valorTotal = selecionados.length === 4
-          ? 39.99
+          ? 49.99
           : selecionados.reduce((acc, item) => acc + item.preco, 0);
         fbq('track', 'InitiateCheckout', {
           content_name: selecionados.length === 4
